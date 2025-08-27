@@ -5,14 +5,14 @@ It converts latitude and longitude coordinates into a human-readable address.
 
 ---
 
-## 🚀 Features
+## Features
 - Reverse geocode latitude & longitude into an address
 - Uses the [Positionstack](https://positionstack.com/) free or paid API
 - Lightweight and easy to use (only requires `requests` library)
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 ```perl
     reverse-geocode-positionstack/
 │── reverse_geocode.py   # Main function to fetch address
@@ -23,7 +23,7 @@ It converts latitude and longitude coordinates into a human-readable address.
 
 ---
 
-## 📦 Installation
+## Installation
 
 Clone the repository and install dependencies:
 
@@ -34,7 +34,7 @@ pip install -r requirements.txt
 
 ```
 ---
-## ⚡ Usage
+## Usage
 
 from reverse_geocode import get_address
 
@@ -57,7 +57,7 @@ Sign up and get your API Access Key
 Replace "YOUR_POSITIONSTACK_ACCESS_KEY" in the code with your key
 
 ---
-## 📝 Example Output
+## Example Output
 
 ```bash
 Address, City, Country
@@ -65,6 +65,6 @@ Address, City, Country
 ```
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License. Feel free to use and modify it.
